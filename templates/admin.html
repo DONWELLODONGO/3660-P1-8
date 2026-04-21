@@ -1,0 +1,44 @@
+{% extends "common/layout.html" %}
+
+{% block title %}Admin - TechSales Pro{% endblock %}
+
+{% block content %}
+<h1>Admin</h1>
+<p class="lead">
+    Administration tools. Use these to manage data and the database.
+</p>
+
+{% if message %}
+    <p class="form-notice {% if not success %}form-notice-error{% endif %}">
+        {{ message }}
+    </p>
+{% endif %}
+
+<h2>Add Data</h2>
+<div class="admin-actions">
+    <a href="{{ url_for('professionals_add') }}" class="btn">
+        Add a professional
+    </a>
+    <a href="{{ url_for('services_add') }}" class="btn">
+        Add a service category
+    </a>
+    <a href="{{ url_for('services_add') }}" class="btn">
+        Add a service
+    </a>
+</div>
+
+<h2>Database</h2>
+<div class="admin-actions">
+    <a href="{{ url_for('data_backup') }}"
+       class="btn"
+       onclick="return confirm('Back up the current database? This will overwrite backup.db.');">
+        Back up database
+    </a>
+
+    <a href="{{ url_for('data_restore') }}"
+       class="btn btn-warning"
+       onclick="return confirm('Restore the database from backup? This will overwrite the current company.db.');">
+        Restore database
+    </a>
+</div>
+{% endblock %}

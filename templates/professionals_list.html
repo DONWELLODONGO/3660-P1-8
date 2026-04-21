@@ -1,0 +1,9 @@
+<div class="professionals-grid">
+    {% for p in professionals %}
+        <article class="pro-card">
+            <img src="{{ url_for('static', filename='images/professional' ~ p.id ~ '.' ~ p.image_ext) }}"
+                 alt="Portrait of {{ p.name }}">
+            <h3>{{ p.name }}</h3>
+        </article>
+    {% endfor %}
+</div>

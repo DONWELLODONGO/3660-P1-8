@@ -1,0 +1,51 @@
+{% extends "common/layout.html" %}
+
+{% block title %}Add Service - TechSales Pro{% endblock %}
+
+{% block content %}
+<h1>Add Service / Category</h1>
+<p class="lead">
+    Existing categories and services are shown below, with an "Add Service"
+    form under each category. Use the form at the bottom to add a new category.
+</p>
+
+{% if error %}
+    <p class="form-notice form-notice-error">{{ error }}</p>
+{% endif %}
+
+{# Reuse the list partial, this time with inline add-service forms #}
+{% with show_add_form = True %}
+    {% include "services_list.html" %}
+{% endwith %}
+
+<h2>Add a new category</h2>
+
+<form method="post"
+      action="{{ url_for('services_add_category') }}"
+      enctype="multipart/form-data"
+      class="contact-form">
+
+    <div class="form-group">
+        <label for="name">Category name</label>
+        <input type="text"
+               id="name"
+               name="name"
+               value="{{ sticky_category_name|default('') }}"
+               required>
+    </div>
+
+    <div class="form-group">
+        <label for="image_file">Category icon</label>
+        <input type="file"
+               id="image_file"
+               name="image_file"
+               accept=".png,.gif,.jpg,.jpeg,image/png,image/gif,image/jpeg"
+               required>
+    </div>
+
+    <div class="form-actions">
+        <button type="submit" class="btn">Add Category</button>
+        <a href="{{ url_for('admin') }}" class="btn btn-cancel">Cancel</a>
+    </div>
+</form>
+{% endblock %}

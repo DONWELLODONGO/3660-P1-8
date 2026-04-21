@@ -1,0 +1,40 @@
+{#
+  services_list.html - Partial listing categories + services, without page headers.
+
+  Expected context:
+    - service_rows: rows from model.get_services() (LEFT JOIN result)
+    - show_add_form (optional): if True, renders an "Add Service" form under
+      each category with the categoryid pre-filled in a hidden input.
+#}
+{% for category_id, rows in service_rows|groupby('category_id') %}
+    {% set first = rows[0] %}
+    <section class="service-category">
+        <img src="{{ url_for('static', filename='images/category' ~ first.category_id ~ '.' ~ first.category_image_ext) }}"
+             alt="{{ first.category_name }}"
+             class="category-icon">
+        <h2>{{ first.category_name }}</h2>
+
+        <ul class="service-list">
+            {% for r in rows %}
+                {% if r.servicename %}
+                    <li>{{ r.servicename }}</li>
+                {% endif %}
+            {% endfor %}
+        </ul>
+
+        {% if show_add_form %}
+            <form method="post"
+                  action="{{ url_for('services_add') }}"
+                  class="inline-form">
+                <input type="hidden" name="categoryid" value="{{ first.category_id }}">
+                <label for="servicename_{{ first.category_id }}" class="sr-only">New service</label>
+                <input type="text"
+                       id="servicename_{{ first.category_id }}"
+                       name="servicename"
+                       placeholder="New service name"
+                       required>
+                <button type="submit" class="btn btn-small">Add Service</button>
+            </form>
+        {% endif %}
+    </section>
+{% endfor %}
