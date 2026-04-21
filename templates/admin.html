@@ -1,0 +1,31 @@
+{% extends "common/layout.html" %}
+
+{% block title %}Admin - TechSales Pro{% endblock %}
+
+{% block content %}
+<h1>Admin</h1>
+<p class="lead">
+    Database administration tools. Use these to back up the current
+    database or restore it from the last backup.
+</p>
+
+{% if message %}
+    <p class="form-notice {% if not success %}form-notice-error{% endif %}">
+        {{ message }}
+    </p>
+{% endif %}
+
+<div class="admin-actions">
+    <a href="{{ url_for('data_backup') }}"
+       class="btn"
+       onclick="return confirm('Back up the current database? This will overwrite backup.db.');">
+        Back up database
+    </a>
+
+    <a href="{{ url_for('data_restore') }}"
+       class="btn btn-warning"
+       onclick="return confirm('Restore the database from backup? This will overwrite the current company.db.');">
+        Restore database
+    </a>
+</div>
+{% endblock %}

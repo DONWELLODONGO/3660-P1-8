@@ -1,0 +1,33 @@
+{% extends "common/layout.html" %}
+
+{% block title %}Services - TechSales Pro{% endblock %}
+
+{% block content %}
+<h1>Our Services</h1>
+<p class="lead">
+    From first assessment to full deployment, TechSales Pro offers
+    end-to-end technology sales and consulting services.
+</p>
+
+{#
+   service_rows comes from a LEFT JOIN of categories + services,
+   so rows share category info. Group them by category_id in Jinja
+   using the |groupby filter.
+#}
+{% for category_id, rows in service_rows|groupby('category_id') %}
+    {% set first = rows[0] %}
+    <section class="service-category">
+        <img src="{{ url_for('static', filename='images/category' ~ first.category_id ~ '.' ~ first.category_image_ext) }}"
+             alt="{{ first.category_name }}"
+             class="category-icon">
+        <h2>{{ first.category_name }}</h2>
+        <ul class="service-list">
+            {% for r in rows %}
+                {% if r.servicename %}
+                    <li>{{ r.servicename }}</li>
+                {% endif %}
+            {% endfor %}
+        </ul>
+    </section>
+{% endfor %}
+{% endblock %}
