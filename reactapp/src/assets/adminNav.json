@@ -1,0 +1,5 @@
+[
+  { "label": "Home",             "url": "/home" },
+  { "label": "Add Professional", "url": "/professionals_add" },
+  { "label": "Add Service",      "url": "/services_add" }
+]

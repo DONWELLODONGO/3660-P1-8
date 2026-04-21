@@ -1,0 +1,19 @@
+# Webhost
+**/index.cgi
+**/.htaccess
+!reactapp/public/.htaccess
+
+# React build artifacts
+reactapp/node_modules/
+reactapp/dist/
+reactapp/.vite/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# OS
+.DS_Store
