@@ -1,0 +1,13 @@
+# Webhost CGI starter files (not needed in repo per P2 instructions)
+**/index.cgi
+**/.htaccess
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# OS
+.DS_Store

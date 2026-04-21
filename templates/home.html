@@ -1,0 +1,18 @@
+{% extends "common/layout.html" %}
+
+{% block title %}Home - TechSales Pro{% endblock %}
+
+{% block content %}
+<section class="hero">
+    <h1>When you need technology done right</h1>
+    <h2>TechSales Pro</h2>
+    <p class="lead">
+        TechSales Pro delivers expert technology sales consulting and
+        solutions for businesses pursuing digital transformation. Our
+        team pairs deep technical knowledge with proven sales strategy
+        to help you choose, buy, and deploy the right technology.
+    </p>
+    <img src="{{ url_for('static', filename='images/cloud.jpg') }}"
+         alt="TechSales Pro - technology solutions">
+</section>
+{% endblock %}

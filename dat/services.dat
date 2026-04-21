@@ -1,0 +1,32 @@
+[
+    {
+        "category": "Cloud & Infrastructure",
+        "description": "Helping you build and migrate to modern, scalable cloud environments.",
+        "services": [
+            "Cloud Migration Assessment",
+            "AWS / Azure / GCP Architecture Consulting",
+            "Hybrid and Multi-Cloud Strategy",
+            "Infrastructure Cost Optimization"
+        ]
+    },
+    {
+        "category": "Cybersecurity",
+        "description": "Protecting your organization with proven security tools and practices.",
+        "services": [
+            "Security Posture Audit",
+            "Endpoint Protection Rollout",
+            "Identity & Access Management (IAM)",
+            "Incident Response Planning"
+        ]
+    },
+    {
+        "category": "Data & Analytics",
+        "description": "Turning raw data into decisions your leadership can act on.",
+        "services": [
+            "Business Intelligence Platform Selection",
+            "Data Warehouse Implementation",
+            "Dashboard & KPI Design",
+            "AI / ML Readiness Assessment"
+        ]
+    }
+]

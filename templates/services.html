@@ -1,0 +1,23 @@
+{% extends "common/layout.html" %}
+
+{% block title %}Services - TechSales Pro{% endblock %}
+
+{% block content %}
+<h1>Our Services</h1>
+<p class="lead">
+    From first assessment to full deployment, TechSales Pro offers
+    end-to-end technology sales and consulting services.
+</p>
+
+{% for cat in categories %}
+    <section class="service-category">
+        <h2>{{ cat.category }}</h2>
+        <p>{{ cat.description }}</p>
+        <ul class="service-list">
+            {% for s in cat.services %}
+                <li>{{ s }}</li>
+            {% endfor %}
+        </ul>
+    </section>
+{% endfor %}
+{% endblock %}

@@ -1,0 +1,23 @@
+[
+    {
+        "name": "Alex Carter",
+        "title": "Chief Solutions Architect",
+        "email": "alex@techsalespro.example",
+        "bio": "Fifteen years designing cloud infrastructure for Fortune 500 clients. Alex leads our technical consulting practice.",
+        "image": "alex.jpg"
+    },
+    {
+        "name": "James Rivera",
+        "title": "Director of Enterprise Sales",
+        "email": "james@techsalespro.example",
+        "bio": "Former VP at two SaaS unicorns. James helps clients navigate procurement, licensing, and vendor negotiation.",
+        "image": "james.jpg"
+    },
+    {
+        "name": "Maria Alvarez",
+        "title": "Head of Customer Success",
+        "email": "maria@techsalespro.example",
+        "bio": "Maria ensures every TechSales Pro engagement delivers lasting value through training, adoption, and ongoing support.",
+        "image": "maria.jpg"
+    }
+]
