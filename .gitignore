@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Node / React
+node_modules/
+dist/
+.vite/
+
+# Mac junk
+.DS_Store
+
+# Editor junk
+.vscode/
+.idea/
+
+# Environment
+.env

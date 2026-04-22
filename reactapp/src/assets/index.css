@@ -1,0 +1,569 @@
+/* TechSales Pro - P2 Flask Stylesheet */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+}
+
+body {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f4efe6; /* non-white */
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ---------- Header / Nav ---------- */
+header {
+    background-color: #2b2b2b;
+    width: 100%;
+}
+
+header nav {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 1rem 2rem;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.brand {
+    color: #fff;
+    font-size: 1.5rem;
+    text-decoration: none;
+    font-weight: normal;
+}
+
+.nav-toggle {
+    display: none;
+    background: none;
+    border: 1px solid #fff;
+    color: #fff;
+    font-size: 1.3rem;
+    padding: 0.25rem 0.6rem;
+    cursor: pointer;
+}
+
+.nav-links {
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+}
+
+.nav-links a {
+    color: #fff;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.nav-welcome {
+    color: #cfcfcf;
+    font-style: italic;
+    padding: 0 0.25rem;
+}
+
+.nav-link-button {
+    background: none;
+    border: none;
+    color: #fff;
+    cursor: pointer;
+    font: inherit;
+    padding: 0;
+    text-decoration: underline;
+}
+.nav-link-button:hover { color: #cfcfcf; }
+
+.nav-links a:hover,
+.nav-links a:focus {
+    color: #cfcfcf;
+}
+
+/* ---------- Main ---------- */
+main {
+    flex: 1 0 auto;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+.hero {
+    margin-bottom: 3rem;
+}
+
+.hero img {
+    width: 100%;
+    max-height: 400px;
+    object-fit: cover;
+    margin-top: 1.5rem;
+}
+
+h1 {
+    font-size: 2.5rem;
+    font-weight: normal;
+    margin-bottom: 0.5rem;
+}
+
+h2 {
+    font-size: 1.6rem;
+    font-weight: normal;
+    color: #666;
+    margin-bottom: 1.5rem;
+}
+
+h3 {
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+}
+
+p {
+    margin-bottom: 1rem;
+    max-width: 72ch;
+}
+
+.lead {
+    font-size: 1.15rem;
+    color: #555;
+}
+
+/* ---------- Professionals ---------- */
+.professionals-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+.pro-card {
+    background: #fff;
+    border: 1px solid #ddd;
+    padding: 1.25rem;
+}
+
+.pro-card img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    margin-bottom: 0.75rem;
+}
+
+/* ---------- Services ---------- */
+.service-category {
+    background: #fff;
+    border: 1px solid #ddd;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.service-category h2 {
+    color: #2b2b2b;
+    margin-bottom: 0.75rem;
+}
+
+.service-list {
+    list-style: disc;
+    margin-left: 1.5rem;
+}
+
+.service-list li {
+    margin-bottom: 0.35rem;
+}
+
+/* ---------- Category icons on services page ---------- */
+.category-icon {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-bottom: 0.75rem;
+    display: block;
+}
+
+/* ---------- Admin page ---------- */
+.admin-actions {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin-top: 1.5rem;
+}
+
+.btn-warning {
+    background-color: #a33;
+}
+.btn-warning:hover { background-color: #c44; }
+
+.btn-cancel {
+    background-color: #888;
+}
+.btn-cancel:hover { background-color: #aaa; }
+
+.btn-small {
+    padding: 0.4rem 0.9rem;
+    font-size: 0.9rem;
+}
+
+.form-actions {
+    display: flex;
+    gap: 0.75rem;
+    align-items: center;
+    margin-top: 1rem;
+    flex-wrap: wrap;
+}
+
+.inline-form {
+    display: flex;
+    gap: 0.6rem;
+    align-items: center;
+    margin-top: 0.75rem;
+    flex-wrap: wrap;
+}
+
+.inline-form input[type="text"] {
+    flex: 1 1 220px;
+    padding: 0.5rem;
+    border: 1px solid #ccc;
+    font-family: inherit;
+    font-size: 0.95rem;
+}
+
+.sr-only {
+    position: absolute;
+    left: -10000px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+}
+
+/* ---------- Image Upload widget ---------- */
+.image-upload {
+    display: block;
+}
+
+.image-upload-filename {
+    display: inline-block;
+    margin-left: 0.5rem;
+    color: #555;
+    font-size: 0.9rem;
+    word-break: break-all;
+}
+
+.image-upload-preview {
+    margin-top: 0.75rem;
+    max-width: 240px;
+}
+
+.image-upload-preview img {
+    width: 100%;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.form-notice-error {
+    background: #fbeae9;
+    border-color: #b26a6a;
+    color: #8a1f1f;
+}
+
+/* ---------- Contact form ---------- */
+.contact-form {
+    background: #fff;
+    border: 1px solid #ddd;
+    padding: 1.5rem;
+    max-width: 600px;
+    margin-top: 1.5rem;
+}
+
+.form-group {
+    margin-bottom: 1.25rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.4rem;
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 0.6rem;
+    border: 1px solid #ccc;
+    font-family: inherit;
+    font-size: 1rem;
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.btn {
+    display: inline-block;
+    padding: 0.7rem 1.5rem;
+    background-color: #2b2b2b;
+    color: #fff;
+    border: none;
+    font-family: inherit;
+    font-size: 1rem;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.btn:hover { background-color: #444; }
+
+.form-notice {
+    background: #e8f4ea;
+    border: 1px solid #7fb98b;
+    padding: 0.75rem 1rem;
+    margin-bottom: 1rem;
+    max-width: 600px;
+}
+
+/* ---------- Footer ---------- */
+footer {
+    background-color: #2b2b2b;
+    color: #fff;
+    padding: 1.5rem 2rem;
+    text-align: center;
+    flex-shrink: 0;
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+footer p {
+    margin: 0 auto 0.5rem;
+    max-width: 72ch;
+    font-size: 0.9rem;
+}
+
+.disclaimer {
+    font-size: 0.8rem;
+    color: #bbb;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 768px) {
+    .nav-toggle { display: inline-block; }
+
+    .nav-links {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        gap: 0.75rem;
+        margin-top: 0.75rem;
+    }
+
+    .nav-links.show { display: flex; }
+
+    .nav-links a {
+        display: block;
+        padding: 0.4rem 0;
+    }
+
+    h1 { font-size: 2rem; }
+
+    main { padding: 1.25rem; }
+}
+
+img, video {
+    max-width: 100%;
+    height: auto;
+}
+
+/* ============================================================
+   P7 - Edit Mode / CRUD UI
+   ============================================================ */
+
+/* --- EditText --- */
+.edit-text {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+}
+
+.edit-text-value {
+    display: inline-block;
+}
+
+.edit-btn {
+    background: none;
+    border: 1px solid #aaa;
+    color: #555;
+    font-size: 0.85rem;
+    padding: 0.1rem 0.4rem;
+    cursor: pointer;
+    line-height: 1;
+    border-radius: 3px;
+    transition: background-color 0.15s, color 0.15s;
+}
+.edit-btn:hover {
+    background-color: #2b2b2b;
+    color: #fff;
+}
+
+.edit-text-input {
+    padding: 0.35rem 0.5rem;
+    border: 1px solid #2b2b2b;
+    font-family: inherit;
+    font-size: inherit;
+    background: #fffbea;
+    min-width: 180px;
+}
+.edit-text-input.saving {
+    background: #e8e8e8;
+    color: #888;
+    border-color: #aaa;
+}
+
+/* --- EditImage --- */
+.edit-image {
+    display: inline-block;
+    position: relative;
+}
+
+.edit-image-clickable {
+    cursor: pointer;
+    outline: 2px dashed #c99a2a;
+    outline-offset: 3px;
+    transition: outline-color 0.15s;
+}
+.edit-image-clickable:hover {
+    outline-color: #2b2b2b;
+}
+.edit-image-clickable.saving {
+    opacity: 0.5;
+    cursor: wait;
+}
+
+/* --- Button sizes --- */
+.btn-xsmall {
+    padding: 0.15rem 0.5rem;
+    font-size: 0.8rem;
+    line-height: 1.2;
+    margin-left: 0.5rem;
+}
+
+/* --- Edit Profile --- */
+.edit-profile {
+    max-width: 600px;
+    margin-top: 1rem;
+}
+
+.edit-profile-row {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 0.85rem;
+    padding: 0.5rem 0.75rem;
+    background: #fff;
+    border: 1px solid #ddd;
+}
+
+.edit-profile-row label {
+    font-weight: bold;
+    min-width: 110px;
+}
+
+.edit-password-form {
+    margin-top: 1.5rem;
+}
+
+.edit-password-form h3 {
+    margin-bottom: 0.75rem;
+}
+
+/* --- Admin Users page --- */
+.admin-users-list {
+    display: grid;
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+}
+
+.admin-user-card {
+    background: #fff;
+    border: 1px solid #ddd;
+    padding: 1.25rem 1.5rem;
+}
+
+.admin-user-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-bottom: 1rem;
+    padding-bottom: 0.75rem;
+    border-bottom: 1px solid #eee;
+}
+
+.admin-user-header h2 {
+    font-size: 1.3rem;
+    color: #2b2b2b;
+    margin-bottom: 0;
+}
+
+.admin-user-muted {
+    color: #888;
+    font-size: 0.9rem;
+    font-weight: normal;
+}
+
+.admin-user-controls {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+}
+
+.admin-user-controls label {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-size: 0.95rem;
+}
+
+.edit-level-select {
+    padding: 0.3rem 0.5rem;
+    border: 1px solid #ccc;
+    font-family: inherit;
+    font-size: 0.95rem;
+}
+
+/* --- Services: editable list items / drag and drop --- */
+.service-item {
+    margin-bottom: 0.35rem;
+}
+
+.service-item.editable {
+    cursor: grab;
+    padding: 0.2rem 0.4rem;
+    border-radius: 3px;
+    transition: background-color 0.15s;
+}
+.service-item.editable:hover {
+    background-color: #f0ead9;
+}
+.service-item.editable:active {
+    cursor: grabbing;
+}
+
+.service-category.drop-target {
+    background: #fffbea;
+    outline: 2px dashed #c99a2a;
+    outline-offset: -2px;
+}
