@@ -1,6 +1,6 @@
 [
-    { "label": "Home",          "url": "/home" },
-    { "label": "Professionals", "url": "/professionals" },
-    { "label": "Services",      "url": "/services" },
-    { "label": "Contact",       "url": "/contact" }
+    { "label": "Home",          "endpoint": "home" },
+    { "label": "Professionals", "endpoint": "professionals" },
+    { "label": "Services",      "endpoint": "services" },
+    { "label": "Contact",       "endpoint": "contact" }
 ]

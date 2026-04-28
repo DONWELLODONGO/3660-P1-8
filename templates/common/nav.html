@@ -6,14 +6,13 @@
         </button>
         <ul class="nav-links" id="navLinks">
             {% for link in navlinks %}
-                <li><a href="{{ link.url }}">{{ link.label }}</a></li>
+                <li><a href="{{ url_for(link.endpoint) }}">{{ link.label }}</a></li>
             {% endfor %}
         </ul>
     </div>
 </nav>
 
 <script>
-    // Hamburger toggle only - no AJAX (rubric requires AJAX be removed)
     (function () {
         var t = document.getElementById('navToggle');
         var l = document.getElementById('navLinks');
