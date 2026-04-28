@@ -11,3 +11,6 @@ venv/
 
 # OS
 .DS_Store
+
+# Phusion Passenger - webhost generates this, don't commit
+passenger_wsgi.py
