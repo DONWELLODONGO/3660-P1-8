@@ -1,10 +1,6 @@
-# React Router SPA: rewrite all unmatched paths back to index.html
-# so client-side routing works when user reloads /services, /admin, etc.
-<IfModule mod_rewrite.c>
-  RewriteEngine On
-  RewriteBase /p6/
-  RewriteRule ^index\.html$ - [L]
-  RewriteCond %{REQUEST_FILENAME} !-f
-  RewriteCond %{REQUEST_FILENAME} !-d
-  RewriteRule . /p6/index.html [L]
-</IfModule>
+RewriteEngine On
+RewriteBase /p6/
+RewriteRule ^index\.html$ - [L]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule . /p6/index.html [L]
