@@ -1,19 +1,8 @@
-# Python
 __pycache__/
 *.pyc
 *.pyo
-
-# Node / React
-node_modules/
-dist/
-.vite/
-
-# Mac junk
 .DS_Store
-
-# Editor junk
-.vscode/
-.idea/
-
-# Environment
-.env
+node_modules/
+flaskapp/passenger_wsgi.py
+reactapp/dist/
+reactapp/node_modules/
