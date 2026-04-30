@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+node_modules/
+flaskapp/passenger_wsgi.py
+flaskapp/dat/.fakepay_token.json
+reactapp/dist/
+reactapp/node_modules/
